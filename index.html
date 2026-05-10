@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sweet Bites Bakery</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;400;600;700&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link href="https://unpkg.com/lucide@latest/dist/umd/lucide.js" rel="preload" as="script" />
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-inner">
+      <a href="#home" class="nav-logo">Sweet Bites</a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home" class="nav-link active" data-section="home">Home</a></li>
+        <li><a href="#menu" class="nav-link" data-section="menu">Our Menu</a></li>
+        <li><a href="#about" class="nav-link" data-section="about">Our Story</a></li>
+        <li><a href="#contact" class="nav-link" data-section="contact">Contact</a></li>
+      </ul>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero" id="home">
+    <div class="hero-overlay"></div>
+    <img
+      src="https://images.unsplash.com/photo-1509440159596-0249088772ff?w=1600&q=80"
+      alt="Bakery interior"
+      class="hero-bg"
+    />
+    <div class="hero-content animate-in">
+      <p class="hero-tag">Neighbourhood Patisserie</p>
+      <h1 class="hero-title">Handcrafted with<br /><em>pure joy</em></h1>
+      <p class="hero-sub">
+        Artisan cakes, delicate pastries, and rich chocolates — made from scratch every morning in our cozy bakery.
+      </p>
+      <div class="hero-btns">
+        <a href="#menu" class="btn btn-primary">Explore Menu</a>
+        <a href="#about" class="btn btn-outline">Our Story</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- CATEGORIES -->
+  <section class="section categories-section" id="categories">
+    <div class="container">
+      <div class="section-header">
+        <h2>Our Specialties</h2>
+        <p>Explore our range of meticulously crafted treats, from celebration cakes to daily indulgences.</p>
+      </div>
+      <div class="categories-grid">
+        <a href="#menu" class="category-card" data-filter="Cakes">
+          <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=600&q=80" alt="Cakes" />
+          <div class="category-overlay"></div>
+          <div class="category-info">
+            <h3>Cakes</h3>
+            <p>Handcrafted cakes in a variety of flavors, baked fresh daily</p>
+            <span class="category-cta">Explore &rarr;</span>
+          </div>
+        </a>
+        <a href="#menu" class="category-card" data-filter="Pastries">
+          <img src="https://images.unsplash.com/photo-1555507036-ab1f4038808a?w=600&q=80" alt="Pastries" />
+          <div class="category-overlay"></div>
+          <div class="category-info">
+            <h3>Pastries</h3>
+            <p>Flaky, buttery pastries made with the finest French techniques</p>
+            <span class="category-cta">Explore &rarr;</span>
+          </div>
+        </a>
+        <a href="#menu" class="category-card" data-filter="Chocolates">
+          <img src="https://images.unsplash.com/photo-1481391319762-47dff72954d9?w=600&q=80" alt="Chocolates" />
+          <div class="category-overlay"></div>
+          <div class="category-info">
+            <h3>Chocolates</h3>
+            <p>Artisan chocolates crafted from single-origin cacao</p>
+            <span class="category-cta">Explore &rarr;</span>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FEATURED / BESTSELLERS -->
+  <section class="section featured-section" id="featured">
+    <div class="container">
+      <div class="section-header">
+        <h2>Current Favorites</h2>
+        <p>What our neighbors are loving right now.</p>
+      </div>
+      <div class="products-grid" id="featuredGrid"></div>
+    </div>
+  </section>
+
+  <!-- FULL MENU -->
+  <section class="section menu-section" id="menu">
+    <div class="container">
+      <div class="section-header">
+        <h2>Our Full Menu</h2>
+        <p>Every item made fresh, every single day.</p>
+      </div>
+      <div class="filter-tabs" id="filterTabs">
+        <button class="tab-btn active" data-cat="All">All</button>
+        <button class="tab-btn" data-cat="Cakes">Cakes</button>
+        <button class="tab-btn" data-cat="Pastries">Pastries</button>
+        <button class="tab-btn" data-cat="Chocolates">Chocolates</button>
+      </div>
+      <div class="products-grid" id="menuGrid"></div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="section about-section" id="about">
+    <div class="container about-inner">
+      <div class="about-img-wrap">
+        <img src="https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=800&q=80" alt="Baker at work" />
+      </div>
+      <div class="about-text">
+        <span class="about-badge">Est. 2009</span>
+        <h2>Baked slow.<br />Enjoyed fully.</h2>
+        <p>
+          We believe that the best things take time. That's why we start before the sun comes up, using traditional methods and the finest ingredients to bring you pastries that don't just taste good — they make you feel good.
+        </p>
+        <p>
+          No shortcuts. No artificial flavors. Just real butter, rich chocolate, and a whole lot of love baked into every single item.
+        </p>
+        <div class="about-stats">
+          <div class="stat">
+            <strong>15+</strong>
+            <span>Years of baking</span>
+          </div>
+          <div class="stat">
+            <strong>50+</strong>
+            <span>Daily fresh items</span>
+          </div>
+          <div class="stat">
+            <strong>100%</strong>
+            <span>Natural ingredients</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section class="section testimonials-section">
+    <div class="container">
+      <div class="section-header">
+        <h2>What People Say</h2>
+        <p>Straight from our happiest customers.</p>
+      </div>
+      <div class="testimonials-grid">
+        <div class="testimonial-card">
+          <div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          <p>"The dark chocolate gateau is absolutely divine. I order one every birthday and it never disappoints."</p>
+          <strong>Priya S.</strong>
+        </div>
+        <div class="testimonial-card">
+          <div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          <p>"Best croissants I've had outside of Paris. Perfectly flaky and buttery every single time."</p>
+          <strong>Rahul M.</strong>
+        </div>
+        <div class="testimonial-card">
+          <div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          <p>"Their hazelnut praline bonbons are dangerously addictive. I always end up buying three boxes."</p>
+          <strong>Anika T.</strong>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="section contact-section" id="contact">
+    <div class="container">
+      <div class="contact-inner">
+        <div class="contact-info">
+          <h2>Visit Us</h2>
+          <p>We'd love to see you in person. Come by for a coffee, a pastry, and a little moment of joy.</p>
+          <div class="contact-details">
+            <div class="contact-item">
+              <strong>Address</strong>
+              <span>42 Baker Lane, Mumbai, MH 400001</span>
+            </div>
+            <div class="contact-item">
+              <strong>Hours</strong>
+              <span>Mon – Sat: 7:00 AM – 8:00 PM<br />Sunday: 8:00 AM – 6:00 PM</span>
+            </div>
+            <div class="contact-item">
+              <strong>Phone</strong>
+              <span>+91 98765 43210</span>
+            </div>
+            <div class="contact-item">
+              <strong>Email</strong>
+              <span>hello@sweetbitesbakery.in</span>
+            </div>
+          </div>
+        </div>
+        <form class="contact-form" id="contactForm">
+          <h3>Send us a message</h3>
+          <div class="form-group">
+            <label for="name">Your Name</label>
+            <input type="text" id="name" placeholder="e.g. Rahul Sharma" required />
+          </div>
+          <div class="form-group">
+            <label for="email">Email Address</label>
+            <input type="email" id="email" placeholder="e.g. rahul@email.com" required />
+          </div>
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" rows="4" placeholder="Custom cake order? Special event? Tell us..." required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary w-full">Send Message</button>
+          <div class="form-success" id="formSuccess">
+            Thank you! We'll get back to you within 24 hours.
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <a href="#home" class="nav-logo">Sweet Bites</a>
+        <p>Handcrafted with love since 2009. Every bite tells a story.</p>
+      </div>
+      <div class="footer-links">
+        <div class="footer-col">
+          <strong>Menu</strong>
+          <a href="#menu">Cakes</a>
+          <a href="#menu">Pastries</a>
+          <a href="#menu">Chocolates</a>
+        </div>
+        <div class="footer-col">
+          <strong>Bakery</strong>
+          <a href="#about">Our Story</a>
+          <a href="#contact">Contact</a>
+          <a href="#contact">Custom Orders</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2025 Sweet Bites Bakery. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- PRODUCT MODAL -->
+  <div class="modal-overlay" id="modalOverlay">
+    <div class="modal" id="modal">
+      <button class="modal-close" id="modalClose">&times;</button>
+      <div class="modal-body" id="modalBody"></div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
